@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>49x · Árajánlat · HCC</title>
+  <link rel="icon" href="https://s3.eu-central-1.amazonaws.com/49x.ai/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="proposal.css" />
+</head>
+<body>
+
+<!-- PROPOSAL_CHROME_NAV: Single bar for gate + proposal — no duplicate nav, avoids logo jump on unlock. -->
+<nav id="proposal-nav" class="nav nav--tall" data-i18n-attr="aria-label|nav.aria_label">
+  <div class="nav-inner">
+    <span class="nav-wordmark">
+      <img src="49x_logo.png" alt="49x" width="35" height="26" />
+    </span>
+    <div class="nav-links">
+      <a href="#situation" data-i18n="nav.link_understanding"></a>
+      <a href="#solutions" data-i18n="nav.link_solutions"></a>
+      <a href="#pricing" data-i18n="nav.link_pricing"></a>
+      <a href="#timeline" data-i18n="nav.link_timeline"></a>
+    </div>
+    <span class="nav-tag">
+      <span class="nav-font-zoom">
+        <button type="button" class="nav-font-zoom__trigger" id="page-zoom-trigger" aria-haspopup="true" aria-controls="page-zoom-panel" data-i18n-attr="aria-label|aria.page_zoom_trigger">
+          <svg class="nav-font-zoom__glyph" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="38" height="38" aria-hidden="true">
+            <text x="18.5" y="25" font-size="14" font-weight="700" font-family="DM Sans, system-ui, sans-serif" fill="currentColor" text-anchor="middle" opacity="0.88">A</text>
+            <text x="9.5" y="26.5" font-size="23" font-weight="700" font-family="DM Sans, system-ui, sans-serif" fill="currentColor" text-anchor="middle">A</text>
+          </svg>
+        </button>
+        <div id="page-zoom-panel" class="nav-font-zoom__panel" role="group" data-i18n-attr="aria-label|aria.page_zoom_group">
+          <div class="nav-font-zoom__slider-wrap">
+            <div class="nav-font-zoom__range-row">
+              <input type="range" id="page-font-zoom" class="nav-font-zoom__range" min="0" max="2" step="1" value="0" aria-valuemin="0" aria-valuemax="2" aria-valuenow="0" aria-valuetext="" />
+            </div>
+            <div class="nav-font-zoom__ticks">
+              <button type="button" class="nav-font-zoom__tick-a nav-font-zoom__tick-a--1" data-page-zoom-step="0" data-i18n-attr="aria-label|aria.page_zoom_tick_0">A</button>
+              <button type="button" class="nav-font-zoom__tick-a nav-font-zoom__tick-a--2" data-page-zoom-step="1" data-i18n-attr="aria-label|aria.page_zoom_tick_1">A</button>
+              <button type="button" class="nav-font-zoom__tick-a nav-font-zoom__tick-a--3" data-page-zoom-step="2" data-i18n-attr="aria-label|aria.page_zoom_tick_2">A</button>
+            </div>
+          </div>
+        </div>
+      </span>
+      <img src="HCC.webp" width="92" height="60" data-i18n-attr="alt|assets.client_logo_alt" />
+    </span>
+  </div>
+</nav>
+
+<div id="password-gate" class="password-gate">
+  <div class="password-gate__body">
+    <form id="password-gate-form" class="password-gate__form" novalidate>
+      <label for="password" class="password-gate__label" data-i18n="password.label"></label>
+      <input
+        id="password"
+        name="password"
+        type="password"
+        autocomplete="current-password"
+        class="password-gate__input"
+        data-i18n-attr="placeholder|password.placeholder"
+        autofocus
+      />
+      <p id="password-gate-error" class="password-gate__error" hidden role="alert"></p>
+      <button type="submit" class="password-gate__submit" data-i18n="password.continue"></button>
+    </form>
+  </div>
+</div>
+
+<div id="proposal-main" class="proposal-main">
+
+<div class="hero-viewport">
+<header class="hero" id="hero">
+  <div class="wrap">
+    <span class="eyebrow">
+      <span class="hero-badge-dot" aria-hidden="true"></span>
+      <span data-i18n="hero.eyebrow"></span>
+    </span>
+    <h1 class="hero-title reveal" data-i18n-html="hero.title_html"></h1>
+    <p class="hero-sub reveal" data-i18n="hero.sub"></p>
+    <div class="hero-meta reveal" data-i18n-html="hero.meta_html"></div>
+  </div>
+</header>
+</div>
+
+<section class="section modules-bg section--situation" id="situation">
+  <div class="section-situation-geom" aria-hidden="true">
+    <svg viewBox="0 0 300 220" fill="none" xmlns="http://www.w3.org/2000/svg" style="overflow: visible;">
+      <defs>
+        <linearGradient id="sit-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="var(--color-purpleX-500)" stop-opacity="0.15" />
+          <stop offset="100%" stop-color="var(--color-purpleX-500)" stop-opacity="0.04" />
+        </linearGradient>
+      </defs>
+      <g>
+        <circle cx="210" cy="118" r="88" stroke="var(--color-purpleX-500)" stroke-opacity="0.22" stroke-width="1.25" />
+      </g>
+      <g class="geom-orbit-plx">
+        <path d="M60 175 L126 92 L192 175 Z" stroke="var(--color-purpleX-500)" stroke-opacity="0.16" stroke-width="1" fill="var(--color-purpleX-500)" fill-opacity="0.03" stroke-linejoin="round" />
+        <circle cx="126" cy="92" r="4" fill="var(--color-purpleX-500)" fill-opacity="0.4" />
+      </g>
+      <g class="geom-orbit-plx-rev">
+        <rect x="187" y="7" width="46" height="46" rx="4" transform="rotate(24 210 30)" stroke="var(--color-purpleX-500)" stroke-opacity="0.2" stroke-width="1.1" fill="none" />
+        <circle cx="210" cy="30" r="4" fill="var(--color-purpleX-500)" fill-opacity="0.4" />
+      </g>
+      <g class="geom-orbit-plx">
+        <circle cx="262" cy="189" r="28" fill="url(#sit-grad)" stroke="var(--color-purpleX-500)" stroke-opacity="0.18" stroke-width="1" />
+        <circle cx="262" cy="189" r="4" fill="var(--color-purpleX-500)" fill-opacity="0.4" />
+      </g>
+    </svg>
+  </div>
+  <div class="wrap">
+    <div class="section-intro reveal">
+      <span class="eyebrow" data-i18n="sections.situation.eyebrow"></span>
+      <h2 data-i18n="sections.situation.title"></h2>
+      <p class="lead" data-i18n="sections.situation.lead"></p>
+    </div>
+    <div data-i18n-html="situation.body_html"></div>
+  </div>
+</section>
+
+<section class="section modules-bg" id="solutions">
+  <div class="wrap">
+    <div class="section-intro reveal">
+      <span class="eyebrow-accent eyebrow" data-i18n="sections.solutions.eyebrow"></span>
+      <h2 data-i18n="sections.solutions.title"></h2>
+      <p class="lead" data-i18n="sections.solutions.lead"></p>
+    </div>
+
+    <div class="module-list" data-i18n-html="solutions.modules_html"></div>
+
+    <div class="solutions-future-ai-rail">
+      <div class="future-ai-card reveal">
+        <div class="future-ai-card__label" data-i18n="solutions_modules.future_ai.label"></div>
+        <div class="future-ai-card__tags" data-i18n-html="solutions_modules.future_ai.tags_html"></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="section pricing-bg" id="pricing">
+  <div class="wrap">
+    <div class="section-intro reveal">
+      <span class="eyebrow" data-i18n="sections.pricing.eyebrow"></span>
+      <h2 data-i18n="sections.pricing.title"></h2>
+      <p class="lead" data-i18n="sections.pricing.lead"></p>
+    </div>
+
+    <div class="pricing-table-wrap reveal" data-i18n-html="pricing.table_html"></div>
+
+  </div>
+</section>
+
+<!-- PROPOSAL_CHROME_GANTT: Host element only; chart built from text.js + proposal.js. -->
+<section class="section gantt-section" id="timeline">
+  <div class="wrap">
+    <div class="section-intro reveal">
+      <span class="eyebrow-green eyebrow" data-i18n="sections.timeline.eyebrow"></span>
+      <h2 data-i18n="sections.timeline.title"></h2>
+      <p class="lead" data-i18n="sections.timeline.lead"></p>
+    </div>
+
+    <div class="gantt-wrap reveal">
+      <div class="gantt-chart" id="gantt-chart"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="footer-brand">
+        <img src="49x_logo_white.png" alt="49x" width="96" height="96" />
+      </div>
+    </div>
+    <div class="footer-block" data-i18n-html="footer.contact_block_html"></div>
+    <div class="footer-block" data-i18n-html="footer.meta_block_html"></div>
+  </div>
+</footer>
+
+</div>
+
+<script src="proposal.js"></script>
+
+</body>
+</html>
